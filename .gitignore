@@ -1,1 +1,6 @@
 node_modules/
+audit.ps1
+build.ps1
+outreach-dm.txt
+sbom-addon.txt
+one-pager-saas-linkedin-cto_Version3.md
