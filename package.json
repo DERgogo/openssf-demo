@@ -1,0 +1,12 @@
+{
+  "name": "openssf-demo",
+  "version": "0.1.0",
+  "description": "Minimal OpenSSF Best Practices Passing demo",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  }
+}
