@@ -1,5 +1,8 @@
 # OpenSSF Repo-Härtung — Einordnung
 
+> Ziel: Dieses Repository ist **keine Produktdokumentation**, sondern eine
+> nachvollziehbare Referenz- und Lernimplementierung.
+
 > Hinweis: Dieses Repository dokumentiert einen früheren Angebotsstand.
 
 Das ursprüngliche **„OpenSSF Repo-Härtung (Starter)“**-Angebot entstand in einer Phase,
