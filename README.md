@@ -4,8 +4,8 @@
 
 Das ursprüngliche **„OpenSSF Repo-Härtung (Starter)“**-Angebot entstand in einer Phase,
 in der der Fokus auf der **punktuellen Auditfähigkeit einzelner Open-Source-Repositories**
-nach :contentReference[oaicite:0]{index=0} Best Practices lag
-(z. B. CI, SBOM, SECURITY.md, Dependabot).
+nach **OpenSSF Best Practices** lag
+(z. B. CI, SBOM, SECURITY.md, Dependabot).
 
 ---
 
