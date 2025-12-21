@@ -2,9 +2,10 @@
 
 > Hinweis: Dieses Repository dokumentiert einen früheren Angebotsstand.
 
-Das ursprüngliche „OpenSSF Repo-Härtung (Starter)“-Angebot entstand in einer Phase,
+Das ursprüngliche **„OpenSSF Repo-Härtung (Starter)“**-Angebot entstand in einer Phase,
 in der der Fokus auf der **punktuellen Auditfähigkeit einzelner Open-Source-Repositories**
-nach OpenSSF Best Practices lag (z. B. CI, SBOM, SECURITY.md, Dependabot).
+nach :contentReference[oaicite:0]{index=0} Best Practices lag
+(z. B. CI, SBOM, SECURITY.md, Dependabot).
 
 ---
 
@@ -35,14 +36,16 @@ auch bei Wachstum, Teamwechsel oder regulatorischem Druck.
 ## Für wen dieser Ansatz gedacht ist
 
 Dieser Ansatz richtet sich **nicht** an Projekte, die nur:
+
 - einzelne Security-Fixes suchen
 - „audit-ready aussehen“ möchten
 - oder kurzfristig Tools nachrüsten wollen
 
 Sondern an Teams und Maintainer, die:
+
 - ihr Projekt **strategisch und nachhaltig** aufstellen wollen
 - langfristige Wartbarkeit und Compliance ernst nehmen
-- ein Setup erwarten, das sich wie ein **kleines Betriebssystem** anfühlt:
+- ein Setup erwarten, das sich wie ein **kleines Betriebssystem** anfühlt:  
   modular, robust und klar geführt
 
 ---
@@ -57,4 +60,6 @@ Wenn du dein Projekt auf dieses Niveau bringen willst,
 sprich mich gern an.
 
 **Kontakt:**  
+Gogo
+
 Gogo
