@@ -10,6 +10,6 @@
     "test": "node --test"
   },
   "dependencies": {
-    "undici": "^7.18.2"
+    "undici": "^7.24.5"
   }
 }
